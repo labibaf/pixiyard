@@ -1,0 +1,59 @@
+:root {
+  --ink: #3a2838;
+  --ink-muted: #654e63;
+  --paper: #fffdf7;
+  --cream: #faf1dc;
+  --butter: #fff5cc;
+  --blush: #ffe6ed;
+  --berry: #c43256;
+  --berry-hover: #a72444;
+  --matcha: #2f7d57;
+  --border-w: 3px;
+  --font-pixel: 'Silkscreen', ui-monospace, 'SFMono-Regular', monospace;
+  --font-pixel-lyrics: 'Pixelify Sans', 'Silkscreen', ui-monospace, 'SFMono-Regular', monospace;
+  --font-body: 'Nunito', system-ui, -apple-system, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  overflow: clip;
+  overscroll-behavior: none;
+}
+
+body {
+  font-family: var(--font-body);
+  color: var(--ink);
+  background-color: var(--cream);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+:where(button, input, a, [tabindex]):focus-visible {
+  outline: 3px solid #1d4ed8;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px var(--paper);
+}
+
+@media (forced-colors: active) {
+  :where(button, input, a, [tabindex]):focus-visible {
+    outline: 3px solid Highlight;
+    box-shadow: none;
+  }
+}
+
+button,
+input {
+  font-family: inherit;
+  color: inherit;
+}
